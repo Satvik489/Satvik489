@@ -13,25 +13,19 @@ I'm currently learning programming by building small practical projects and impr
 - **PCM Formula Quiz** – A Python-based quiz covering Physics, Chemistry, and Mathematics.
 - **Student Marks Analyzer** – Calculates total marks, percentage, grades, and highest-scoring subject.
 
-## 💻 Skills & Technologies
+### Skills & Expertise
+- **Programming:** Python (currently expanding)
+- **Tools & Platforms:** Google Colab, GitHub
+- **Core Concepts:** Basic AI/ML concepts, Problem-solving
 
-- Python
-- Google Colab
-- GitHub
-- Basic AI/ML concepts
-
-  ## 🎨 Interests & Hobbies
-
-- ⚽ Football
-- 🎨 Painting
-- 🎵 Music
-
-## 🎯 Currently Learning
-
+### Currently Learning
 - Python programming
-- Artificial Intelligence
-- Machine Learning
-- Problem-solving
+- Artificial Intelligence & Machine Learning
+
+### Interests & Hobbies
+- Football
+- Painting
+- Music
 
 ## 📫 Connect With Me
 
